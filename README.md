@@ -1,0 +1,1 @@
+# Spanish-Manuscript-decryption-using-TrOCR
